@@ -2,6 +2,34 @@
  {
   "chainId": 42161,
   "chain": "arbitrum",
+  "block": 528799928,
+  "tx": "0x6f12f753a222801304c932f0e0fc34546720ca14c9c8b933f6a95d5f3531eebd",
+  "logIndex": 21,
+  "event": "ReceiveLibrarySet",
+  "symbol": "XAUT0",
+  "kind": "layerzero-adapter",
+  "oapp": "0xf40542a7b66ad7c68c459ee3679635d2fdb6df39",
+  "eid": 33002,
+  "newLib": "0x7B9E184e07a6EE1aC23eAe0fe8D6Be2f663f05e6"
+ },
+ {
+  "chainId": 42161,
+  "chain": "arbitrum",
+  "block": 528799928,
+  "tx": "0x6f12f753a222801304c932f0e0fc34546720ca14c9c8b933f6a95d5f3531eebd",
+  "logIndex": 25,
+  "event": "UlnConfigSet",
+  "symbol": "XAUT0",
+  "kind": "layerzero-adapter",
+  "oapp": "0xf40542a7b66ad7c68c459ee3679635d2fdb6df39",
+  "eid": 33002,
+  "requiredDVNs": 3,
+  "optionalThreshold": 0,
+  "singleVerifier": false
+ },
+ {
+  "chainId": 42161,
+  "chain": "arbitrum",
   "block": 528688667,
   "tx": "0x1d1c0d509e754a3ae1e8c2805b4979bdad01b65ad3f660a3bf724752c36a5cba",
   "logIndex": 6,
@@ -793,6 +821,34 @@
  {
   "chainId": 43114,
   "chain": "avalanche",
+  "block": 101806777,
+  "tx": "0xf00b8b1f3add5aa5d8b8e3f5097e6108b84db1f207b77aeeaf8b1a734562dcd7",
+  "logIndex": 5,
+  "event": "ReceiveLibrarySet",
+  "symbol": "XAUT0",
+  "kind": "layerzero-adapter",
+  "oapp": "0x7e7866bc840aff9f517a49afdbfc9e7c7aba9a68",
+  "eid": 33002,
+  "newLib": "0xbf3521d309642FA9B1c91A08609505BA09752c61"
+ },
+ {
+  "chainId": 43114,
+  "chain": "avalanche",
+  "block": 101806777,
+  "tx": "0xf00b8b1f3add5aa5d8b8e3f5097e6108b84db1f207b77aeeaf8b1a734562dcd7",
+  "logIndex": 9,
+  "event": "UlnConfigSet",
+  "symbol": "XAUT0",
+  "kind": "layerzero-adapter",
+  "oapp": "0x7e7866bc840aff9f517a49afdbfc9e7c7aba9a68",
+  "eid": 33002,
+  "requiredDVNs": 3,
+  "optionalThreshold": 0,
+  "singleVerifier": false
+ },
+ {
+  "chainId": 43114,
+  "chain": "avalanche",
   "block": 100923137,
   "tx": "0x7ff4ee8264702ec355dfe8ba15985507c11e50ab558f505117710aec5394bd2d",
   "logIndex": 0,
@@ -1131,6 +1187,34 @@
   "delegate": "0xDDF71a6ddf3FCABBbA4D607b57f0f6Fc0265bb84"
  },
  {
+  "chainId": 57073,
+  "chain": "ink",
+  "block": 62530854,
+  "tx": "0xc0676848c24b896f1bf00d02ff18e014f8594e9d4dc539f1b594c73aa54cb5cd",
+  "logIndex": 34,
+  "event": "ReceiveLibrarySet",
+  "symbol": "USDT0",
+  "kind": "layerzero-adapter",
+  "oapp": "0x1cb6de532588fca4a21b7209de7c456af8434a65",
+  "eid": 33002,
+  "newLib": "0x473132bb594caEF281c68718F4541f73FE14Dc89"
+ },
+ {
+  "chainId": 57073,
+  "chain": "ink",
+  "block": 62530854,
+  "tx": "0xc0676848c24b896f1bf00d02ff18e014f8594e9d4dc539f1b594c73aa54cb5cd",
+  "logIndex": 38,
+  "event": "UlnConfigSet",
+  "symbol": "USDT0",
+  "kind": "layerzero-adapter",
+  "oapp": "0x1cb6de532588fca4a21b7209de7c456af8434a65",
+  "eid": 33002,
+  "requiredDVNs": 3,
+  "optionalThreshold": 0,
+  "singleVerifier": false
+ },
+ {
   "chainId": 8453,
   "chain": "base",
   "block": 62473826,
@@ -1308,6 +1392,18 @@
   "oapp": "0x6bd83abc39391af1e24826e90237c4bd3468b5d2",
   "eid": 30168,
   "newLib": "0xc70AB6f32772f59fBfc23889Caf4Ba3376C84bAf"
+ },
+ {
+  "chainId": 1,
+  "chain": "ethereum",
+  "block": 26526101,
+  "tx": "0x76f6351f72d36037ff4a7c247808a35e6c0d7ecd12285488edd474ea6ace748c",
+  "logIndex": 35,
+  "event": "DelegateSet",
+  "symbol": "rsETH",
+  "kind": "layerzero-adapter",
+  "oapp": "0x85d456b2dff1fd8245387c0bfb64dfb700e98ef3",
+  "delegate": "0x49bD9989E31aD35B0A62c20BE86335196A3135B1"
  },
  {
   "chainId": 1,
