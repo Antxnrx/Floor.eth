@@ -2,6 +2,18 @@
  {
   "chainId": 42161,
   "chain": "arbitrum",
+  "block": 528688667,
+  "tx": "0x1d1c0d509e754a3ae1e8c2805b4979bdad01b65ad3f660a3bf724752c36a5cba",
+  "logIndex": 6,
+  "event": "DelegateSet",
+  "symbol": "rsETH",
+  "kind": "layerzero-oft",
+  "oapp": "0x4186bfc76e2e237523cbc30fd220fe055156b41f",
+  "delegate": "0xe15109D97e84cacEd271502C5D1DBbC50A4D6B0C"
+ },
+ {
+  "chainId": 42161,
+  "chain": "arbitrum",
   "block": 526070321,
   "tx": "0x8e00cd1fe191acfddb778b912da7611109b7c2304b5dd6b482b5bc02971e9246",
   "logIndex": 5,
