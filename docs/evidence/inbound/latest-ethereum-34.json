@@ -1,5 +1,5 @@
 {
- "block": 26526653,
+ "block": 26530672,
  "rpcs": [
   "eth-mainnet.public.blastapi.io",
   "api.zan.top",
@@ -98,7 +98,7 @@
    "kind": "adapter",
    "sharedDecimals": 6,
    "tokenDecimals": 6,
-   "escrowTokens": 24334277.550217,
+   "escrowTokens": 22362200.717991,
    "eids": [
     30110,
     30125,
@@ -114,8 +114,8 @@
     {
      "name": "inbound-limit",
      "eid": 30110,
-     "forkBlock": 26526653,
-     "escrowSD": "24334277550217",
+     "forkBlock": 26530672,
+     "escrowSD": "22362200717991",
      "outcome": "TEST_ERROR",
      "revert": "InvalidMsgType(0)",
      "maxAcceptedSD": null,
@@ -124,8 +124,8 @@
     {
      "name": "inbound-limit",
      "eid": 30125,
-     "forkBlock": 26526653,
-     "escrowSD": "24334277550217",
+     "forkBlock": 26530672,
+     "escrowSD": "22362200717991",
      "outcome": "TEST_ERROR",
      "revert": "InvalidMsgType(0)",
      "maxAcceptedSD": null,
@@ -134,8 +134,8 @@
     {
      "name": "inbound-limit",
      "eid": 30168,
-     "forkBlock": 26526653,
-     "escrowSD": "24334277550217",
+     "forkBlock": 26530672,
+     "escrowSD": "22362200717991",
      "outcome": "TEST_ERROR",
      "revert": "InvalidMsgType(0)",
      "maxAcceptedSD": null,
@@ -144,8 +144,8 @@
     {
      "name": "inbound-limit",
      "eid": 30343,
-     "forkBlock": 26526653,
-     "escrowSD": "24334277550217",
+     "forkBlock": 26530672,
+     "escrowSD": "22362200717991",
      "outcome": "TEST_ERROR",
      "revert": "InvalidMsgType(0)",
      "maxAcceptedSD": null,
@@ -154,8 +154,8 @@
     {
      "name": "inbound-limit",
      "eid": 30420,
-     "forkBlock": 26526653,
-     "escrowSD": "24334277550217",
+     "forkBlock": 26530672,
+     "escrowSD": "22362200717991",
      "outcome": "TEST_ERROR",
      "revert": "InvalidMsgType(0)",
      "maxAcceptedSD": null,
@@ -212,7 +212,7 @@
     {
      "name": "inbound-limit",
      "eid": 30110,
-     "forkBlock": 26526653,
+     "forkBlock": 26530672,
      "escrowSD": "10900",
      "outcome": "TEST_ERROR",
      "revert": "InvalidMsgType(0)",
@@ -222,7 +222,7 @@
     {
      "name": "inbound-limit",
      "eid": 30125,
-     "forkBlock": 26526653,
+     "forkBlock": 26530672,
      "escrowSD": "10900",
      "outcome": "TEST_ERROR",
      "revert": "InvalidMsgType(0)",
@@ -232,7 +232,7 @@
     {
      "name": "inbound-limit",
      "eid": 30343,
-     "forkBlock": 26526653,
+     "forkBlock": 26530672,
      "escrowSD": "10900",
      "outcome": "TEST_ERROR",
      "revert": "InvalidMsgType(0)",
@@ -242,7 +242,7 @@
     {
      "name": "inbound-limit",
      "eid": 30420,
-     "forkBlock": 26526653,
+     "forkBlock": 26530672,
      "escrowSD": "10900",
      "outcome": "TEST_ERROR",
      "revert": "InvalidMsgType(0)",
@@ -319,7 +319,7 @@
     {
      "name": "inbound-limit",
      "eid": 30465,
-     "forkBlock": 26526653,
+     "forkBlock": 26530672,
      "escrowSD": "0",
      "outcome": "UNKNOWN",
      "revert": "Error(ERC20: transfer amount exceeds balance)",
@@ -402,7 +402,7 @@
     {
      "name": "inbound-limit",
      "eid": 30465,
-     "forkBlock": 26526653,
+     "forkBlock": 26530672,
      "escrowSD": "0",
      "outcome": "UNKNOWN",
      "revert": "Error(ERC20: transfer amount exceeds balance)",
@@ -442,30 +442,7 @@
    "underlying": "0xcd5fe23c85820f7b72d0926fc9b05b43e359b7ee",
    "issuer": "etherfi",
    "type": "ProxyOFT",
-   "kind": "adapter",
-   "sharedDecimals": 6,
-   "tokenDecimals": 18,
-   "escrowTokens": 0.021471,
-   "eids": [
-    30326
-   ],
-   "outcome": "TEST_ERROR",
-   "routeCounts": {
-    "TEST_ERROR": 1
-   },
-   "results": [
-    {
-     "name": "inbound-limit",
-     "eid": 30326,
-     "forkBlock": 26526653,
-     "escrowSD": "21471",
-     "outcome": "TEST_ERROR",
-     "revert": "revert (no data)",
-     "maxAcceptedSD": null,
-     "proof": "small (1 SD) reverts: revert (no data)"
-    }
-   ],
-   "crossCheck": "agree"
+   "error": "RPC Request failed."
   },
   {
    "oapp": "0xcd2eb13d6831d4602d80e5db9230a57596cdca63",
@@ -506,7 +483,7 @@
     {
      "name": "inbound-limit",
      "eid": 30102,
-     "forkBlock": 26526653,
+     "forkBlock": 26530672,
      "escrowSD": "0",
      "outcome": "UNKNOWN",
      "revert": "Error(ERC20: transfer amount exceeds balance)",
@@ -516,7 +493,7 @@
     {
      "name": "inbound-limit",
      "eid": 30110,
-     "forkBlock": 26526653,
+     "forkBlock": 26530672,
      "escrowSD": "0",
      "outcome": "UNKNOWN",
      "revert": "Error(ERC20: transfer amount exceeds balance)",
@@ -526,7 +503,7 @@
     {
      "name": "inbound-limit",
      "eid": 30111,
-     "forkBlock": 26526653,
+     "forkBlock": 26530672,
      "escrowSD": "0",
      "outcome": "UNKNOWN",
      "revert": "Error(ERC20: transfer amount exceeds balance)",
@@ -536,7 +513,7 @@
     {
      "name": "inbound-limit",
      "eid": 30165,
-     "forkBlock": 26526653,
+     "forkBlock": 26530672,
      "escrowSD": "0",
      "outcome": "UNKNOWN",
      "revert": "Error(ERC20: transfer amount exceeds balance)",
@@ -546,7 +523,7 @@
     {
      "name": "inbound-limit",
      "eid": 30183,
-     "forkBlock": 26526653,
+     "forkBlock": 26530672,
      "escrowSD": "0",
      "outcome": "UNKNOWN",
      "revert": "Error(ERC20: transfer amount exceeds balance)",
@@ -556,7 +533,7 @@
     {
      "name": "inbound-limit",
      "eid": 30184,
-     "forkBlock": 26526653,
+     "forkBlock": 26530672,
      "escrowSD": "0",
      "outcome": "UNKNOWN",
      "revert": "Error(ERC20: transfer amount exceeds balance)",
@@ -566,7 +543,7 @@
     {
      "name": "inbound-limit",
      "eid": 30214,
-     "forkBlock": 26526653,
+     "forkBlock": 26530672,
      "escrowSD": "0",
      "outcome": "UNKNOWN",
      "revert": "Error(ERC20: transfer amount exceeds balance)",
@@ -576,7 +553,7 @@
     {
      "name": "inbound-limit",
      "eid": 30243,
-     "forkBlock": 26526653,
+     "forkBlock": 26530672,
      "escrowSD": "0",
      "outcome": "UNKNOWN",
      "revert": "Error(ERC20: transfer amount exceeds balance)",
@@ -586,7 +563,7 @@
     {
      "name": "inbound-limit",
      "eid": 30260,
-     "forkBlock": 26526653,
+     "forkBlock": 26530672,
      "escrowSD": "0",
      "outcome": "UNKNOWN",
      "revert": "Error(ERC20: transfer amount exceeds balance)",
@@ -596,7 +573,7 @@
     {
      "name": "inbound-limit",
      "eid": 30280,
-     "forkBlock": 26526653,
+     "forkBlock": 26530672,
      "escrowSD": "0",
      "outcome": "UNKNOWN",
      "revert": "Error(ERC20: transfer amount exceeds balance)",
@@ -606,7 +583,7 @@
     {
      "name": "inbound-limit",
      "eid": 30303,
-     "forkBlock": 26526653,
+     "forkBlock": 26530672,
      "escrowSD": "0",
      "outcome": "UNKNOWN",
      "revert": "Error(ERC20: transfer amount exceeds balance)",
@@ -619,7 +596,7 @@
  ],
  "tally": {
   "NO_PEERS": 6,
-  "TEST_ERROR": 3,
+  "TEST_ERROR": 2,
   "UNKNOWN": 3
  },
  "selfCheck": {
