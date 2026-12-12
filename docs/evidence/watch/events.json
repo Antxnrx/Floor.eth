@@ -544,6 +544,18 @@
  {
   "chainId": 56,
   "chain": "bsc",
+  "block": 138726640,
+  "tx": "0x6642a877fdc04b32e3990852ad14a95f5c8f5874391db59b4e5591d31141e5a7",
+  "logIndex": 414,
+  "event": "DelegateSet",
+  "symbol": "SOMI",
+  "kind": "layerzero-oft",
+  "oapp": "0xa9616e5e23ec1582c2828b025becf3ef610e266f",
+  "delegate": "0x15dFB30cE4bCf5c878Fa4CFFDf8624e597Ebe604"
+ },
+ {
+  "chainId": 56,
+  "chain": "bsc",
   "block": 135806288,
   "tx": "0x99813a2e708807b747e266803d91cf6ee2562978de7cb9e1c394aace6fef1ea9",
   "logIndex": 251,
