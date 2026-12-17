@@ -1514,6 +1514,18 @@
  {
   "chainId": 8453,
   "chain": "base",
+  "block": 71721055,
+  "tx": "0xf85e4051cbb464b0df4f21cb25c31f28344c4db678189310e1b1792b37e18d1c",
+  "logIndex": 33,
+  "event": "DelegateSet",
+  "symbol": "SOMI",
+  "kind": "layerzero-oft",
+  "oapp": "0x47636b3188774a3e7273d85a537b9ba4ee7b2535",
+  "delegate": "0x4DA3f7bcb159480c9CE6357A35cc220459c2Ca69"
+ },
+ {
+  "chainId": 8453,
+  "chain": "base",
   "block": 71269427,
   "tx": "0xddf4e55c2e2c7240dae22b8af830e1dc273eff5a92e6dc08215ab2987d15c370",
   "logIndex": 79,
@@ -1822,6 +1834,18 @@
   "oapp": "0x6bd83abc39391af1e24826e90237c4bd3468b5d2",
   "eid": 30168,
   "newLib": "0xc70AB6f32772f59fBfc23889Caf4Ba3376C84bAf"
+ },
+ {
+  "chainId": 1,
+  "chain": "ethereum",
+  "block": 26652048,
+  "tx": "0xb23987b96a69759d9391b253e3f477e1b664e4afafaaae712529b06e744dbcbd",
+  "logIndex": 169,
+  "event": "DelegateSet",
+  "symbol": "SOMI",
+  "kind": "layerzero-oft",
+  "oapp": "0x1b0f6590d21dc02b92ad3a7d00f8884dc4f1aed9",
+  "delegate": "0x4DA3f7bcb159480c9CE6357A35cc220459c2Ca69"
  },
  {
   "chainId": 1,
