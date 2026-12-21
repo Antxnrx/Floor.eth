@@ -1,5 +1,5 @@
 {
- "block": 79060834,
+ "block": 79088853,
  "rpcs": [
   "rpc.xlayer.tech",
   "xlayerrpc.okx.com"
@@ -26,7 +26,6 @@
     30280,
     30295,
     30316,
-    30320,
     30322,
     30333,
     30339,
@@ -41,13 +40,13 @@
    ],
    "outcome": "NO_INBOUND_LIMIT",
    "routeCounts": {
-    "NO_INBOUND_LIMIT": 21
+    "NO_INBOUND_LIMIT": 20
    },
    "results": [
     {
      "name": "inbound-limit",
      "eid": 30101,
-     "forkBlock": 79060834,
+     "forkBlock": 79088853,
      "escrowSD": "171802150",
      "outcome": "NO_INBOUND_LIMIT",
      "revert": null,
@@ -57,7 +56,7 @@
     {
      "name": "inbound-limit",
      "eid": 30109,
-     "forkBlock": 79060834,
+     "forkBlock": 79088853,
      "escrowSD": "171802150",
      "outcome": "NO_INBOUND_LIMIT",
      "revert": null,
@@ -67,7 +66,7 @@
     {
      "name": "inbound-limit",
      "eid": 30110,
-     "forkBlock": 79060834,
+     "forkBlock": 79088853,
      "escrowSD": "171802150",
      "outcome": "NO_INBOUND_LIMIT",
      "revert": null,
@@ -77,7 +76,7 @@
     {
      "name": "inbound-limit",
      "eid": 30111,
-     "forkBlock": 79060834,
+     "forkBlock": 79088853,
      "escrowSD": "171802150",
      "outcome": "NO_INBOUND_LIMIT",
      "revert": null,
@@ -87,7 +86,7 @@
     {
      "name": "inbound-limit",
      "eid": 30181,
-     "forkBlock": 79060834,
+     "forkBlock": 79088853,
      "escrowSD": "171802150",
      "outcome": "NO_INBOUND_LIMIT",
      "revert": null,
@@ -97,7 +96,7 @@
     {
      "name": "inbound-limit",
      "eid": 30212,
-     "forkBlock": 79060834,
+     "forkBlock": 79088853,
      "escrowSD": "171802150",
      "outcome": "NO_INBOUND_LIMIT",
      "revert": null,
@@ -107,7 +106,7 @@
     {
      "name": "inbound-limit",
      "eid": 30280,
-     "forkBlock": 79060834,
+     "forkBlock": 79088853,
      "escrowSD": "171802150",
      "outcome": "NO_INBOUND_LIMIT",
      "revert": null,
@@ -117,7 +116,7 @@
     {
      "name": "inbound-limit",
      "eid": 30295,
-     "forkBlock": 79060834,
+     "forkBlock": 79088853,
      "escrowSD": "171802150",
      "outcome": "NO_INBOUND_LIMIT",
      "revert": null,
@@ -127,17 +126,7 @@
     {
      "name": "inbound-limit",
      "eid": 30316,
-     "forkBlock": 79060834,
-     "escrowSD": "171802150",
-     "outcome": "NO_INBOUND_LIMIT",
-     "revert": null,
-     "maxAcceptedSD": "18446744073709551615",
-     "proof": "credits by minting (full escrow + 1 accepted) · uint64-max credit accepted in one inbound message"
-    },
-    {
-     "name": "inbound-limit",
-     "eid": 30320,
-     "forkBlock": 79060834,
+     "forkBlock": 79088853,
      "escrowSD": "171802150",
      "outcome": "NO_INBOUND_LIMIT",
      "revert": null,
@@ -147,7 +136,7 @@
     {
      "name": "inbound-limit",
      "eid": 30322,
-     "forkBlock": 79060834,
+     "forkBlock": 79088853,
      "escrowSD": "171802150",
      "outcome": "NO_INBOUND_LIMIT",
      "revert": null,
@@ -157,7 +146,7 @@
     {
      "name": "inbound-limit",
      "eid": 30333,
-     "forkBlock": 79060834,
+     "forkBlock": 79088853,
      "escrowSD": "171802150",
      "outcome": "NO_INBOUND_LIMIT",
      "revert": null,
@@ -167,7 +156,7 @@
     {
      "name": "inbound-limit",
      "eid": 30339,
-     "forkBlock": 79060834,
+     "forkBlock": 79088853,
      "escrowSD": "171802150",
      "outcome": "NO_INBOUND_LIMIT",
      "revert": null,
@@ -177,7 +166,7 @@
     {
      "name": "inbound-limit",
      "eid": 30362,
-     "forkBlock": 79060834,
+     "forkBlock": 79088853,
      "escrowSD": "171802150",
      "outcome": "NO_INBOUND_LIMIT",
      "revert": null,
@@ -187,7 +176,7 @@
     {
      "name": "inbound-limit",
      "eid": 30367,
-     "forkBlock": 79060834,
+     "forkBlock": 79088853,
      "escrowSD": "171802150",
      "outcome": "NO_INBOUND_LIMIT",
      "revert": null,
@@ -197,7 +186,7 @@
     {
      "name": "inbound-limit",
      "eid": 30383,
-     "forkBlock": 79060834,
+     "forkBlock": 79088853,
      "escrowSD": "171802150",
      "outcome": "NO_INBOUND_LIMIT",
      "revert": null,
@@ -207,7 +196,7 @@
     {
      "name": "inbound-limit",
      "eid": 30390,
-     "forkBlock": 79060834,
+     "forkBlock": 79088853,
      "escrowSD": "171802150",
      "outcome": "NO_INBOUND_LIMIT",
      "revert": null,
@@ -217,7 +206,7 @@
     {
      "name": "inbound-limit",
      "eid": 30396,
-     "forkBlock": 79060834,
+     "forkBlock": 79088853,
      "escrowSD": "171802150",
      "outcome": "NO_INBOUND_LIMIT",
      "revert": null,
@@ -227,7 +216,7 @@
     {
      "name": "inbound-limit",
      "eid": 30398,
-     "forkBlock": 79060834,
+     "forkBlock": 79088853,
      "escrowSD": "171802150",
      "outcome": "NO_INBOUND_LIMIT",
      "revert": null,
@@ -237,7 +226,7 @@
     {
      "name": "inbound-limit",
      "eid": 30410,
-     "forkBlock": 79060834,
+     "forkBlock": 79088853,
      "escrowSD": "171802150",
      "outcome": "NO_INBOUND_LIMIT",
      "revert": null,
@@ -247,7 +236,7 @@
     {
      "name": "inbound-limit",
      "eid": 30600,
-     "forkBlock": 79060834,
+     "forkBlock": 79088853,
      "escrowSD": "171802150",
      "outcome": "NO_INBOUND_LIMIT",
      "revert": null,
