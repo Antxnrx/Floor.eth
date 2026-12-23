@@ -1544,6 +1544,33 @@
  {
   "chainId": 8453,
   "chain": "base",
+  "block": 74249467,
+  "tx": "0x8f5bd1ff41ba5637eb4ed658dda85d79dadf3e4768cb3de276ec5ed2d21fe564",
+  "logIndex": 55,
+  "event": "UlnConfigSet",
+  "symbol": "SAND",
+  "kind": "layerzero-oft",
+  "oapp": "0xac531eb26ca1d21b85126de8fb87e80e09002dcf",
+  "eid": 30101,
+  "requiredDVNs": 1,
+  "optionalThreshold": 0,
+  "singleVerifier": true
+ },
+ {
+  "chainId": 8453,
+  "chain": "base",
+  "block": 74248851,
+  "tx": "0x38aa19859c08b8d0bd6cabcf3f676ee44174e9a83f35279abf0785e37b8d4d8f",
+  "logIndex": 91,
+  "event": "DelegateSet",
+  "symbol": "SAND",
+  "kind": "layerzero-oft",
+  "oapp": "0xac531eb26ca1d21b85126de8fb87e80e09002dcf",
+  "delegate": "0xC277ca33d5c33f280CB3AFD173DF0F5CAd209DC6"
+ },
+ {
+  "chainId": 8453,
+  "chain": "base",
   "block": 72297705,
   "tx": "0x31b26099ba9d6510130e6627c8b3181eb2fb9a206dad9799ae26c4f4ea986423",
   "logIndex": 13,
@@ -1894,6 +1921,34 @@
   "oapp": "0x6bd83abc39391af1e24826e90237c4bd3468b5d2",
   "eid": 30168,
   "newLib": "0xc70AB6f32772f59fBfc23889Caf4Ba3376C84bAf"
+ },
+ {
+  "chainId": 1,
+  "chain": "ethereum",
+  "block": 26692940,
+  "tx": "0x14513f5b49b8100ad32f5cec54afaba45a9812b3144584cda0cec68f711554e1",
+  "logIndex": 666,
+  "event": "UlnConfigSet",
+  "symbol": "USDe",
+  "kind": "layerzero-adapter",
+  "oapp": "0x5d3a1ff2b6bab83b63cd9ad0787074081a52ef34",
+  "eid": 30417,
+  "requiredDVNs": 2,
+  "optionalThreshold": 2,
+  "singleVerifier": false
+ },
+ {
+  "chainId": 1,
+  "chain": "ethereum",
+  "block": 26692940,
+  "tx": "0x14513f5b49b8100ad32f5cec54afaba45a9812b3144584cda0cec68f711554e1",
+  "logIndex": 674,
+  "event": "ReceiveLibrarySet",
+  "symbol": "USDe",
+  "kind": "layerzero-adapter",
+  "oapp": "0x5d3a1ff2b6bab83b63cd9ad0787074081a52ef34",
+  "eid": 30417,
+  "newLib": "0xc02Ab410f0734EFa3F14628780e6e695156024C2"
  },
  {
   "chainId": 1,
