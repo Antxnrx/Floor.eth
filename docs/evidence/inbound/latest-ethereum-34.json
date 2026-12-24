@@ -1,5 +1,5 @@
 {
- "block": 26695286,
+ "block": 26696549,
  "rpcs": [
   "eth-mainnet.public.blastapi.io",
   "api.zan.top",
@@ -29,7 +29,9 @@
    "underlying": "0x514910771af9ca656af840dff83e8264ecf986ca",
    "issuer": "harmony",
    "type": "ProxyOFT",
-   "error": "HTTP request failed."
+   "eids": [],
+   "outcome": "NO_PEERS",
+   "results": []
   },
   {
    "oapp": "0x53e1c2647a6c7fb34c3b18377061cb05ab64d816",
@@ -37,7 +39,7 @@
    "underlying": "0x6c3ea9036406852006290770bedfcaba0e23a0e8",
    "issuer": "glue",
    "type": "ProxyOFT",
-   "error": "HTTP request failed."
+   "error": "RPC Request failed."
   },
   {
    "oapp": "0x688e72142674041f8f6af4c808a4045ca1d6ac82",
@@ -45,7 +47,7 @@
    "underlying": "0x6c3ea9036406852006290770bedfcaba0e23a0e8",
    "issuer": "byusd",
    "type": "ProxyOFT",
-   "error": "HTTP request failed."
+   "error": "RPC Request failed."
   },
   {
    "oapp": "0xa2c323fe5a74adffad2bf3e007e36bb029606444",
@@ -53,7 +55,7 @@
    "underlying": "0x6c3ea9036406852006290770bedfcaba0e23a0e8",
    "issuer": "paypal",
    "type": "ProxyOFT",
-   "error": "HTTP request failed."
+   "error": "RPC Request failed."
   },
   {
    "oapp": "0xe9e8330a71912f03e54e7d93795acd9a56f070aa",
@@ -61,7 +63,7 @@
    "underlying": "0x6c3ea9036406852006290770bedfcaba0e23a0e8",
    "issuer": "plume",
    "type": "ProxyOFT",
-   "error": "HTTP request failed."
+   "error": "RPC Request failed."
   },
   {
    "oapp": "0xfa0e06b54986ad96de87a8c56fea76fbd8d493f8",
@@ -69,7 +71,7 @@
    "underlying": "0x6c3ea9036406852006290770bedfcaba0e23a0e8",
    "issuer": "flow",
    "type": "ProxyOFT",
-   "error": "HTTP request failed."
+   "error": "RPC Request failed."
   },
   {
    "oapp": "0x147bde4f997f0d4c7544ed0c55eacf1e5e6bf9c4",
@@ -77,7 +79,7 @@
    "underlying": "0xe343167631d89b6ffc58b88d6b7fb0228795491d",
    "issuer": "paxos",
    "type": "ProxyOFT",
-   "error": "HTTP request failed."
+   "error": "RPC Request failed."
   },
   {
    "oapp": "0xa755782a71bb7ae05ce9b74646ddb52206b96a65",
@@ -85,7 +87,7 @@
    "underlying": "0xe343167631d89b6ffc58b88d6b7fb0228795491d",
    "issuer": "paxos",
    "type": "ProxyOFT",
-   "error": "HTTP request failed."
+   "error": "RPC Request failed."
   },
   {
    "oapp": "0x1f748c76de468e9d11bd340fa9d5cbadf315dfb0",
@@ -96,7 +98,7 @@
    "kind": "adapter",
    "sharedDecimals": 6,
    "tokenDecimals": 6,
-   "escrowTokens": 22940195.033906,
+   "escrowTokens": 23528420.396271,
    "eids": [
     30110,
     30125,
@@ -112,8 +114,8 @@
     {
      "name": "inbound-limit",
      "eid": 30110,
-     "forkBlock": 26695286,
-     "escrowSD": "22940195033906",
+     "forkBlock": 26696549,
+     "escrowSD": "23528420396271",
      "outcome": "TEST_ERROR",
      "revert": "InvalidMsgType(0)",
      "maxAcceptedSD": null,
@@ -122,8 +124,8 @@
     {
      "name": "inbound-limit",
      "eid": 30125,
-     "forkBlock": 26695286,
-     "escrowSD": "22940195033906",
+     "forkBlock": 26696549,
+     "escrowSD": "23528420396271",
      "outcome": "TEST_ERROR",
      "revert": "InvalidMsgType(0)",
      "maxAcceptedSD": null,
@@ -132,8 +134,8 @@
     {
      "name": "inbound-limit",
      "eid": 30168,
-     "forkBlock": 26695286,
-     "escrowSD": "22940195033906",
+     "forkBlock": 26696549,
+     "escrowSD": "23528420396271",
      "outcome": "TEST_ERROR",
      "revert": "InvalidMsgType(0)",
      "maxAcceptedSD": null,
@@ -142,8 +144,8 @@
     {
      "name": "inbound-limit",
      "eid": 30343,
-     "forkBlock": 26695286,
-     "escrowSD": "22940195033906",
+     "forkBlock": 26696549,
+     "escrowSD": "23528420396271",
      "outcome": "TEST_ERROR",
      "revert": "InvalidMsgType(0)",
      "maxAcceptedSD": null,
@@ -152,8 +154,8 @@
     {
      "name": "inbound-limit",
      "eid": 30420,
-     "forkBlock": 26695286,
-     "escrowSD": "22940195033906",
+     "forkBlock": 26696549,
+     "escrowSD": "23528420396271",
      "outcome": "TEST_ERROR",
      "revert": "InvalidMsgType(0)",
      "maxAcceptedSD": null,
@@ -192,7 +194,63 @@
    "underlying": "0xdac17f958d2ee523a2206206994597c13d831ec7",
    "issuer": "usdt0",
    "type": "ProxyOFT",
-   "error": "HTTP request failed."
+   "kind": "adapter",
+   "sharedDecimals": 6,
+   "tokenDecimals": 6,
+   "escrowTokens": 0.0109,
+   "eids": [
+    30110,
+    30125,
+    30343,
+    30420
+   ],
+   "outcome": "TEST_ERROR",
+   "routeCounts": {
+    "TEST_ERROR": 4
+   },
+   "results": [
+    {
+     "name": "inbound-limit",
+     "eid": 30110,
+     "forkBlock": 26696549,
+     "escrowSD": "10900",
+     "outcome": "TEST_ERROR",
+     "revert": "InvalidMsgType(0)",
+     "maxAcceptedSD": null,
+     "proof": "custom message codec (InvalidMsgType(0)): standard OFT payload rejected, needs an adapter-specific probe"
+    },
+    {
+     "name": "inbound-limit",
+     "eid": 30125,
+     "forkBlock": 26696549,
+     "escrowSD": "10900",
+     "outcome": "TEST_ERROR",
+     "revert": "InvalidMsgType(0)",
+     "maxAcceptedSD": null,
+     "proof": "custom message codec (InvalidMsgType(0)): standard OFT payload rejected, needs an adapter-specific probe"
+    },
+    {
+     "name": "inbound-limit",
+     "eid": 30343,
+     "forkBlock": 26696549,
+     "escrowSD": "10900",
+     "outcome": "TEST_ERROR",
+     "revert": "InvalidMsgType(0)",
+     "maxAcceptedSD": null,
+     "proof": "custom message codec (InvalidMsgType(0)): standard OFT payload rejected, needs an adapter-specific probe"
+    },
+    {
+     "name": "inbound-limit",
+     "eid": 30420,
+     "forkBlock": 26696549,
+     "escrowSD": "10900",
+     "outcome": "TEST_ERROR",
+     "revert": "InvalidMsgType(0)",
+     "maxAcceptedSD": null,
+     "proof": "custom message codec (InvalidMsgType(0)): standard OFT payload rejected, needs an adapter-specific probe"
+    }
+   ],
+   "crossCheck": "agree"
   },
   {
    "oapp": "0x933597a323eb81cae705c5bc29985172fd5a3973",
@@ -200,7 +258,9 @@
    "underlying": "0xdac17f958d2ee523a2206206994597c13d831ec7",
    "issuer": null,
    "type": "ProxyOFT",
-   "error": "HTTP request failed."
+   "eids": [],
+   "outcome": "NO_PEERS",
+   "results": []
   },
   {
    "oapp": "0xc2e75f4db642cf1b8b5ca9a1dc0450dae9505352",
@@ -377,7 +437,7 @@
     {
      "name": "inbound-limit",
      "eid": 30102,
-     "forkBlock": 26695286,
+     "forkBlock": 26696549,
      "escrowSD": "0",
      "outcome": "UNKNOWN",
      "revert": "Error(ERC20: transfer amount exceeds balance)",
@@ -387,7 +447,7 @@
     {
      "name": "inbound-limit",
      "eid": 30110,
-     "forkBlock": 26695286,
+     "forkBlock": 26696549,
      "escrowSD": "0",
      "outcome": "UNKNOWN",
      "revert": "Error(ERC20: transfer amount exceeds balance)",
@@ -397,7 +457,7 @@
     {
      "name": "inbound-limit",
      "eid": 30111,
-     "forkBlock": 26695286,
+     "forkBlock": 26696549,
      "escrowSD": "0",
      "outcome": "UNKNOWN",
      "revert": "Error(ERC20: transfer amount exceeds balance)",
@@ -407,7 +467,7 @@
     {
      "name": "inbound-limit",
      "eid": 30165,
-     "forkBlock": 26695286,
+     "forkBlock": 26696549,
      "escrowSD": "0",
      "outcome": "UNKNOWN",
      "revert": "Error(ERC20: transfer amount exceeds balance)",
@@ -417,7 +477,7 @@
     {
      "name": "inbound-limit",
      "eid": 30183,
-     "forkBlock": 26695286,
+     "forkBlock": 26696549,
      "escrowSD": "0",
      "outcome": "UNKNOWN",
      "revert": "Error(ERC20: transfer amount exceeds balance)",
@@ -427,7 +487,7 @@
     {
      "name": "inbound-limit",
      "eid": 30184,
-     "forkBlock": 26695286,
+     "forkBlock": 26696549,
      "escrowSD": "0",
      "outcome": "UNKNOWN",
      "revert": "Error(ERC20: transfer amount exceeds balance)",
@@ -437,7 +497,7 @@
     {
      "name": "inbound-limit",
      "eid": 30214,
-     "forkBlock": 26695286,
+     "forkBlock": 26696549,
      "escrowSD": "0",
      "outcome": "UNKNOWN",
      "revert": "Error(ERC20: transfer amount exceeds balance)",
@@ -447,7 +507,7 @@
     {
      "name": "inbound-limit",
      "eid": 30243,
-     "forkBlock": 26695286,
+     "forkBlock": 26696549,
      "escrowSD": "0",
      "outcome": "UNKNOWN",
      "revert": "Error(ERC20: transfer amount exceeds balance)",
@@ -457,7 +517,7 @@
     {
      "name": "inbound-limit",
      "eid": 30260,
-     "forkBlock": 26695286,
+     "forkBlock": 26696549,
      "escrowSD": "0",
      "outcome": "UNKNOWN",
      "revert": "Error(ERC20: transfer amount exceeds balance)",
@@ -467,7 +527,7 @@
     {
      "name": "inbound-limit",
      "eid": 30280,
-     "forkBlock": 26695286,
+     "forkBlock": 26696549,
      "escrowSD": "0",
      "outcome": "UNKNOWN",
      "revert": "Error(ERC20: transfer amount exceeds balance)",
@@ -477,7 +537,7 @@
     {
      "name": "inbound-limit",
      "eid": 30303,
-     "forkBlock": 26695286,
+     "forkBlock": 26696549,
      "escrowSD": "0",
      "outcome": "UNKNOWN",
      "revert": "Error(ERC20: transfer amount exceeds balance)",
@@ -489,8 +549,8 @@
   }
  ],
  "tally": {
-  "TEST_ERROR": 1,
-  "NO_PEERS": 4,
+  "NO_PEERS": 6,
+  "TEST_ERROR": 2,
   "UNKNOWN": 1
  },
  "selfCheck": {
