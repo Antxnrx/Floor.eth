@@ -1544,6 +1544,33 @@
  {
   "chainId": 8453,
   "chain": "base",
+  "block": 76382821,
+  "tx": "0xc220e26df2963485903ba60971bd29f1b1cbd901ce12613340ad8251a7329ff0",
+  "logIndex": 187,
+  "event": "UlnConfigSet",
+  "symbol": "SAND",
+  "kind": "layerzero-oft",
+  "oapp": "0xac531eb26ca1d21b85126de8fb87e80e09002dcf",
+  "eid": 30101,
+  "requiredDVNs": 1,
+  "optionalThreshold": 0,
+  "singleVerifier": true
+ },
+ {
+  "chainId": 8453,
+  "chain": "base",
+  "block": 76382798,
+  "tx": "0x90cd0f09fd6459698fc27f2810904421285649a526a0c42a7b01a2fc20ab351c",
+  "logIndex": 16,
+  "event": "DelegateSet",
+  "symbol": "SAND",
+  "kind": "layerzero-oft",
+  "oapp": "0xac531eb26ca1d21b85126de8fb87e80e09002dcf",
+  "delegate": "0x322Dc66Ee066e77f82e3DC77916789d1b3C312f8"
+ },
+ {
+  "chainId": 8453,
+  "chain": "base",
   "block": 74249467,
   "tx": "0x8f5bd1ff41ba5637eb4ed658dda85d79dadf3e4768cb3de276ec5ed2d21fe564",
   "logIndex": 55,
