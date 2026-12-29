@@ -1,5 +1,5 @@
 {
- "block": 26732935,
+ "block": 26735443,
  "rpcs": [
   "eth-mainnet.public.blastapi.io",
   "api.zan.top",
@@ -21,7 +21,7 @@
    "underlying": "0x514910771af9ca656af840dff83e8264ecf986ca",
    "issuer": "hybridge",
    "type": "ProxyOFT",
-   "error": "HTTP request failed."
+   "error": "RPC Request failed."
   },
   {
    "oapp": "0xee381e476b4335b8584a2026f3e845edac2c69de",
@@ -98,7 +98,7 @@
    "kind": "adapter",
    "sharedDecimals": 6,
    "tokenDecimals": 6,
-   "escrowTokens": 26924376.458301,
+   "escrowTokens": 26315775.468893,
    "eids": [
     30110,
     30125,
@@ -114,8 +114,8 @@
     {
      "name": "inbound-limit",
      "eid": 30110,
-     "forkBlock": 26732935,
-     "escrowSD": "26924376458301",
+     "forkBlock": 26735443,
+     "escrowSD": "26315775468893",
      "outcome": "TEST_ERROR",
      "revert": "InvalidMsgType(0)",
      "maxAcceptedSD": null,
@@ -124,8 +124,8 @@
     {
      "name": "inbound-limit",
      "eid": 30125,
-     "forkBlock": 26732935,
-     "escrowSD": "26924376458301",
+     "forkBlock": 26735443,
+     "escrowSD": "26315775468893",
      "outcome": "TEST_ERROR",
      "revert": "InvalidMsgType(0)",
      "maxAcceptedSD": null,
@@ -134,8 +134,8 @@
     {
      "name": "inbound-limit",
      "eid": 30168,
-     "forkBlock": 26732935,
-     "escrowSD": "26924376458301",
+     "forkBlock": 26735443,
+     "escrowSD": "26315775468893",
      "outcome": "TEST_ERROR",
      "revert": "InvalidMsgType(0)",
      "maxAcceptedSD": null,
@@ -144,8 +144,8 @@
     {
      "name": "inbound-limit",
      "eid": 30343,
-     "forkBlock": 26732935,
-     "escrowSD": "26924376458301",
+     "forkBlock": 26735443,
+     "escrowSD": "26315775468893",
      "outcome": "TEST_ERROR",
      "revert": "InvalidMsgType(0)",
      "maxAcceptedSD": null,
@@ -154,8 +154,8 @@
     {
      "name": "inbound-limit",
      "eid": 30420,
-     "forkBlock": 26732935,
-     "escrowSD": "26924376458301",
+     "forkBlock": 26735443,
+     "escrowSD": "26315775468893",
      "outcome": "TEST_ERROR",
      "revert": "InvalidMsgType(0)",
      "maxAcceptedSD": null,
@@ -212,7 +212,7 @@
     {
      "name": "inbound-limit",
      "eid": 30110,
-     "forkBlock": 26732935,
+     "forkBlock": 26735443,
      "escrowSD": "10900",
      "outcome": "TEST_ERROR",
      "revert": "InvalidMsgType(0)",
@@ -222,7 +222,7 @@
     {
      "name": "inbound-limit",
      "eid": 30125,
-     "forkBlock": 26732935,
+     "forkBlock": 26735443,
      "escrowSD": "10900",
      "outcome": "TEST_ERROR",
      "revert": "InvalidMsgType(0)",
@@ -232,7 +232,7 @@
     {
      "name": "inbound-limit",
      "eid": 30343,
-     "forkBlock": 26732935,
+     "forkBlock": 26735443,
      "escrowSD": "10900",
      "outcome": "TEST_ERROR",
      "revert": "InvalidMsgType(0)",
@@ -242,7 +242,7 @@
     {
      "name": "inbound-limit",
      "eid": 30420,
-     "forkBlock": 26732935,
+     "forkBlock": 26735443,
      "escrowSD": "10900",
      "outcome": "TEST_ERROR",
      "revert": "InvalidMsgType(0)",
@@ -258,9 +258,7 @@
    "underlying": "0xdac17f958d2ee523a2206206994597c13d831ec7",
    "issuer": null,
    "type": "ProxyOFT",
-   "eids": [],
-   "outcome": "NO_PEERS",
-   "results": []
+   "error": "RPC Request failed."
   },
   {
    "oapp": "0xc2e75f4db642cf1b8b5ca9a1dc0450dae9505352",
@@ -328,7 +326,30 @@
    "underlying": "0x2260fac5e5542a773aa44fbcfedf7c193bc2c599",
    "issuer": "citrea",
    "type": "ProxyOFT",
-   "error": "RPC Request failed."
+   "kind": "adapter",
+   "sharedDecimals": 8,
+   "tokenDecimals": 8,
+   "escrowTokens": 1.87093875,
+   "eids": [
+    30403
+   ],
+   "outcome": "TEST_ERROR",
+   "routeCounts": {
+    "TEST_ERROR": 1
+   },
+   "results": [
+    {
+     "name": "inbound-limit",
+     "eid": 30403,
+     "forkBlock": 26735443,
+     "escrowSD": "187093875",
+     "outcome": "TEST_ERROR",
+     "revert": "revert (no data)",
+     "maxAcceptedSD": null,
+     "proof": "small (1 SD) reverts: revert (no data)"
+    }
+   ],
+   "crossCheck": "agree"
   },
   {
    "oapp": "0x713441e6e7865ad91c3a89620dff1cdad49900a6",
@@ -372,7 +393,7 @@
    "underlying": "0x68749665ff8d2d112fa859aa293f07a622782f38",
    "issuer": "usdt0",
    "type": "ProxyOFT",
-   "error": "HTTP request failed."
+   "error": "RPC Request failed."
   },
   {
    "oapp": "0x85d456b2dff1fd8245387c0bfb64dfb700e98ef3",
@@ -380,7 +401,7 @@
    "underlying": "0xa1290d69c65a6fe4df752f95823fae25cb99e5a7",
    "issuer": "kelpdao",
    "type": "ProxyOFT",
-   "error": "HTTP request failed."
+   "error": "RPC Request failed."
   },
   {
    "oapp": "0x211cc4dd073734da055fbf44a2b4667d5e5fe5d2",
@@ -388,7 +409,7 @@
    "underlying": "0x9d39a5de30e57443bff2a8307a4256c8797a3497",
    "issuer": "ethena",
    "type": "ProxyOFT",
-   "error": "HTTP request failed."
+   "error": "RPC Request failed."
   },
   {
    "oapp": "0x4eaf10d30a9e988c5e73b328a0ddbd4ffad73913",
@@ -396,7 +417,7 @@
    "underlying": "0xcd5fe23c85820f7b72d0926fc9b05b43e359b7ee",
    "issuer": "etherfi",
    "type": "ProxyOFT",
-   "error": "HTTP request failed."
+   "error": "RPC Request failed."
   },
   {
    "oapp": "0xcd2eb13d6831d4602d80e5db9230a57596cdca63",
@@ -412,12 +433,12 @@
    "underlying": "0xcd5fe23c85820f7b72d0926fc9b05b43e359b7ee",
    "issuer": "etherfi",
    "type": "ProxyOFT",
-   "error": "HTTP request failed."
+   "error": "RPC Request failed."
   }
  ],
  "tally": {
-  "NO_PEERS": 6,
-  "TEST_ERROR": 2
+  "NO_PEERS": 5,
+  "TEST_ERROR": 3
  },
  "selfCheck": {
   "ok": true,
